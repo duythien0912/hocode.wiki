@@ -42,7 +42,39 @@ hocode
 
 # Step 5: Cài các thư viện cần thiết
 ## Server:
+Chạy dòng lệnh sau
+```
+cd hocode-server
+go get
+```
+
 ## Web:
+```
+cd hocode-web
+npm install
+```
+
 # Step 6: Chạy Project
+## Server
+```
+cd hocode-server
+go build
+chmod 755 ./hocode
+./hocode
+```
+
+## Web
+```
+cd hocode-web
+npm run start
+```
+
 # Step 7: Deploy Project
+
+Bạn có thể chỉnh sủa lại server đã connect tại file deploy.sh và chạy
+
+```
+chmod 755 ./deploy.sh
+./deploy.sh
+```
 
