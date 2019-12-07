@@ -14,10 +14,35 @@ Bạn có thể làm theo hướng dẫn sau:
 https://o7planning.org/vi/11921/huong-dan-cai-dat-nodejs-tren-windows
 
 # Step 3: Clone Source Project
-# Step 4: Cài các thư viện cần thiết
+
+```
+git clone https://github.com/duythien0912/hocode.git
+```
+# Step 4: Cấu trúc Project Hocode
+
+```
+hocode
+.
++-- Design              // Thư mục chứa các hình ảnh và file design của project
+|   +-- hocode.xd       // File AdobeXD design project Hocode
++-- hocode-runner       // Server run code online 
+|   +-- docker          // Chứa cấu hình docker cho từng ngôn ngữ khác nhau
+|   +-- frameworks      // Cấu hình file build mặc định của code
+|   +-- lib             // Thư mục code chạy hệ thống runner
+|   --- app.js          // Server NodeJs Runner
++-- hocode-server	// Source Code Server Golang API
+|   +-- handler	        // Thư mục code cho từng router
+|   +-- models		// Chứa các model của database
+|   +-- static		// Chứa web hướng dẫn API
+|   --- server.go       // File Server Golang định nghĩa các router và middleware
++-- hocode-web	        // Source Code Web React
++-- json-server         // Source Code server mockup
+```
+
+
+# Step 5: Cài các thư viện cần thiết
 ## Server:
 ## Web:
-# Step 5: Cấu trúc Project Hocode
 # Step 6: Chạy Project
 # Step 7: Deploy Project
 
